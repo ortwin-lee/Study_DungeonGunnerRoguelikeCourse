@@ -56,7 +56,7 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Dungeon Gunner Course.sln",
+    "dotnet.defaultSolution": "Study_DungeonGunnerRoguelikeCourse.sln",
     "cSpell.words": [
         "Behaviour",
         "Bezier",
